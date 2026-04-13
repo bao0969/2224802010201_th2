@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máy tính bỏ túi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="calculator-top">
+            <div class="student-info">2224802010201 tranquocbao</div>
+            <button class="history-icon" onclick="toggleHistory()">
+                🕒 Lịch sử
+            </button>
+        </div>
+        
+        <div class="display">
+            <div id="result">0</div>
+        </div>
+
+        <div class="history-panel" id="historyPanel" style="display: none;">
+            <div class="history-header">
+                <span>Lịch sử tính toán</span>
+                <button class="btn-close" onclick="toggleHistory()">×</button>
+            </div>
+            <div class="history-content" id="historyContent"></div>
+            <button class="btn-clear-history" onclick="clearHistory()">Xóa lịch sử</button>
+        </div>
+        
+        <div class="memory-row">
+            <button class="memory-btn" onclick="memoryAdd()">M+</button>
+            <button class="memory-btn" onclick="memorySubtract()">M-</button>
+            <button class="memory-btn" onclick="memorySave()">MS</button>
+        </div>
+        
+        <div class="keypad">
+            <button class="btn" onclick="percent()">%</button>
+            <button class="btn" onclick="clearEntry()">CE</button>
+            <button class="btn" onclick="clearCalculator()">C</button>
+            <button class="btn" onclick="backspace()">&#x232B;</button>
+            
+            <button class="btn" onclick="reciprocal()">&#x00B9;/x</button>
+            <button class="btn" onclick="square()">x²</button>
+            <button class="btn" onclick="squareRoot()">&radic;x</button>
+            <button class="btn" onclick="setOperator('/')">&divide;</button>
+            
+            <button class="btn" onclick="appendNumber('7')">7</button>
+            <button class="btn" onclick="appendNumber('8')">8</button>
+            <button class="btn" onclick="appendNumber('9')">9</button>
+            <button class="btn" onclick="setOperator('*')">&times;</button>
+            
+            <button class="btn" onclick="appendNumber('4')">4</button>
+            <button class="btn" onclick="appendNumber('5')">5</button>
+            <button class="btn" onclick="appendNumber('6')">6</button>
+            <button class="btn" onclick="setOperator('-')">-</button>
+            
+            <button class="btn" onclick="appendNumber('1')">1</button>
+            <button class="btn" onclick="appendNumber('2')">2</button>
+            <button class="btn" onclick="appendNumber('3')">3</button>
+            <button class="btn" onclick="setOperator('+')">+</button>
+            
+            <button class="btn" onclick="toggleSign()">+/-</button>
+            <button class="btn" onclick="appendNumber('0')">0</button>
+            <button class="btn" onclick="appendDecimal()">,</button>
+            <button class="btn btn-equals" onclick="calculate()">=</button>
+        </div>
+        
+        <div class="home-indicator"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
